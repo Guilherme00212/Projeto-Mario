@@ -1,0 +1,300 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Mukta", sans-serif;
+}
+
+
+
+.image-01 {
+    width: 350px;
+}
+
+button {
+    background: #C51111;
+    color: white;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.image-02 {
+    height: 500px;
+}
+
+body {
+
+    height: 100vh;
+
+}
+
+.div-01 {
+    margin: 100px;
+    width: 40%;
+}
+
+.box-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+
+}
+
+.box-movie {
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+video {
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.mascara-video {
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+
+
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    text-decoration: none;
+}
+
+.header img {
+    width: 70px;
+}
+
+.header a {
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.header a:hover {
+    color: red;
+    transition: 0.2s ease-in-out;
+}
+
+.link-whatsapp img {
+    width: 60px;
+    cursor: pointer;
+}
+
+.container-link {
+    position: fixed;
+    bottom: 15px;
+    right: 12px;
+    z-index: 2;
+
+}
+
+.formulary {
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    display: flex;
+    left: -340px;
+    transition: left 0.5s ease-in-out;
+
+    /* left: 50%; */
+    /* transform: translateX(-50%); */
+
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 3px;
+    width: 350px;
+    z-index: 3;
+}
+
+form input {
+    height: 40px;
+    padding-left: 5px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    outline-color: #18d80f;
+}
+
+form textarea {
+    height: 100px;
+    padding-left: 5px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    outline-color: #18d80f;
+
+}
+
+.mascara-formulario {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    visibility: hidden;
+    z-index: 1;
+}
+@media screen and (max-width: 900px) {
+    body {
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    .header {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 15px;
+    }
+
+    .header img {
+        width: 60px;
+    }
+
+    .header a {
+        font-size: 18px;
+    }
+
+    .box-first {
+        min-height: calc(100vh - 90px);
+        height: auto;
+        padding: 30px 20px;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .div-01 {
+        width: 100%;
+        max-width: 600px;
+        margin: 20px auto;
+    }
+
+    .image-01 {
+        width: 280px;
+        max-width: 90%;
+    }
+
+    .image-02 {
+        height: 350px;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    video {
+        width: 100vw;
+        height: 100vh;
+        object-fit: cover;
+    }
+
+    .formulary {
+        top: 50%;
+        width: calc(100% - 40px);
+        max-width: 350px;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Celulares */
+@media screen and (max-width: 600px) {
+    .header {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .header img {
+        width: 50px;
+    }
+
+    .header a {
+        font-size: 15px;
+    }
+
+    .box-first {
+        padding: 20px 15px;
+    }
+
+    .div-01 {
+        margin: 10px auto;
+    }
+
+    .image-01 {
+        width: 220px;
+    }
+
+    .image-02 {
+        height: 280px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    button {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .formulary {
+        width: calc(100% - 30px);
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .formulary button {
+        width: 100%;
+        max-width: none;
+        margin-top: 10px;
+    }
+
+    .container-link {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .link-whatsapp img {
+        width: 50px;
+    }
+}
+
+/* Celulares muito pequenos */
+@media screen and (max-width: 400px) {
+    .header a {
+        font-size: 13px;
+    }
+
+    .image-02 {
+        height: 220px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
